@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">X摩擦アプリ</string>
+    <string name="accessibility_service_description">
+        指定したアプリ（既定ではX）が起動したことを検知し、
+        計算問題を解くまで先に進めない画面を表示します。
+        画面の内容の取得や操作は行いません。
+    </string>
+</resources>

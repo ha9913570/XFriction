@@ -1,0 +1,7 @@
+<resources>
+    <color name="primary">#1D9BF0</color>
+    <color name="primary_dark">#0C7ABF</color>
+    <color name="background">#15202B</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="error">#FF6B6B</color>
+</resources>
